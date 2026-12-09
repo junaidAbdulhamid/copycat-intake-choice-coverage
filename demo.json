@@ -1,0 +1,12 @@
+{
+  "required": {
+    "standard": "Ready for shelving",
+    "large-print": "Accessibility shelf",
+    "damaged": "Staff review"
+  },
+  "examples": [
+    {"id":"standard-01","choice":"standard","outcome":"Ready for shelving"},
+    {"id":"large-print-01","choice":"large-print","outcome":"Accessibility shelf"},
+    {"id":"large-print-02","choice":"large-print","outcome":"Ready for shelving"}
+  ]
+}
